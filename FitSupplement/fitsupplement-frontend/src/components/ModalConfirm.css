@@ -1,0 +1,76 @@
+
+.modal-confirm-overlay {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(124,58,237,0.12), rgba(10,12,14,0.55));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  backdrop-filter: blur(6px) saturate(1.1);
+}
+
+.modal-confirm-content {
+  background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(245,241,255,0.96));
+  padding: 22px 28px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 520px;
+  width: min(92%, 520px);
+  box-shadow: 0 12px 40px rgba(16, 24, 40, 0.15);
+  position: relative;
+  color: #102030;
+.modal-confirm-content {
+}
+
+.modal-message {
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #24323a;
+  padding: 6px 4px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  color: #6b7880;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.modal-confirm-btn {
+  padding: 10px 20px;
+  background-image: var(--primary-gradient);
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 10px 30px rgba(124,58,237,0.25), inset 0 -6px 18px rgba(0,0,0,0.08);
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.modal-confirm-btn:hover { transform: translateY(-3px); filter: brightness(1.04); }
+
+.modal-cancel-btn {
+  padding: 8px 18px;
+  background: rgba(255,255,255,0.8);
+  color: #3b2b4a;
+  border: 1px solid rgba(124,58,237,0.12);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal-cancel-btn:hover { background-color: #f4f7f8; }
